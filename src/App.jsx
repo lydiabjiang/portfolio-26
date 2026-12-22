@@ -1,22 +1,21 @@
-import Contact from './components/Contact'
+import { Route, Routes } from 'react-router-dom'
 import Footer from './components/Footer'
-import Hero from './components/Hero'
 import Nav from './components/Nav'
-import Principles from './components/Principles'
-import Services from './components/Services'
-import Work from './components/Work'
+import ScrollManager from './components/ScrollManager'
+import Home from './pages/Home'
+import NotFound from './pages/NotFound'
+import ProjectPage from './pages/ProjectPage'
 
 export default function App() {
   return (
     <>
+      <ScrollManager />
       <Nav />
-      <main>
-        <Hero />
-        <Work />
-        <Principles />
-        <Services />
-        <Contact />
-      </main>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/work/:slug" element={<ProjectPage />} />
+        <Route path="*" element={<NotFound />} />
+      </Routes>
       <Footer />
     </>
   )

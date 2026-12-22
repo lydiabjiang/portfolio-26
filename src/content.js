@@ -5,18 +5,13 @@ export const site = {
   name: 'Lydia Jiang',
   initials: 'LJ',
   role: 'Product Designer',
-  email: 'hello@lydiajiang.com', // TODO: your real email
-  socials: [
-    { label: 'LinkedIn', href: '#' }, // TODO
-    { label: 'Read.cv', href: '#' }, // TODO
-    { label: 'Dribbble', href: '#' }, // TODO
-  ],
+  linkedin: 'https://www.linkedin.com/in/lydjiang/',
 }
 
 export const nav = [
   { label: 'Work', href: '#work' },
   { label: 'Approach', href: '#approach' },
-  { label: 'Services', href: '#services' },
+  { label: 'Prototypes', href: '#prototypes' },
 ]
 
 export const hero = {
@@ -37,85 +32,65 @@ export const marquee = [
   'Working with design systems',
 ]
 
-// TODO: replace with your real case studies.
-// Shown two per row. visual: 'dashboard' | 'mobile' | 'system' | 'research'
-// accent: 'purple' | 'blue' | 'neutral'
-export const projects = [
-  {
-    title: 'Rethinking analytics for small business owners',
-    outcome: '— turning a cluttered dashboard into answers at a glance.',
-    tags: ['SaaS', 'Dashboard', 'UX research', 'Data viz'],
-    visual: 'dashboard',
-    accent: 'purple',
-    href: '#',
-  },
-  {
-    title: 'A calmer onboarding for a personal finance app',
-    outcome: '— from sign-up to first insight in a handful of taps.',
-    tags: ['Mobile', 'Onboarding', 'Product strategy'],
-    visual: 'mobile',
-    accent: 'blue',
-    href: '#',
-  },
-  {
-    title: 'A shared design system for a growing product team',
-    outcome: '— one source of truth for designers and engineers.',
-    tags: ['Design systems', 'Accessibility', 'Documentation'],
-    visual: 'system',
-    accent: 'blue',
-    href: '#',
-  },
-  {
-    title: 'Mapping the patient journey for a telehealth service',
-    outcome: '— research that reshaped the product roadmap.',
-    tags: ['UX research', 'Service design', 'Healthcare'],
-    visual: 'research',
-    accent: 'purple',
-    href: '#',
-  },
-]
+// Projects and their case studies live in src/projects.js
 
 export const principles = [
   {
-    title: 'I start with the problem, not the pixels.',
-    body: 'Before anything gets designed, I dig into the goals, the people using it, and what success actually looks like.',
+    title: 'I start by defining the problem',
+    body: "I define why the project exists, who the users are, and what problems - user and business - we're solving.",
   },
   {
-    title: 'I show my thinking early and often.',
-    body: 'Rough sketches, quick prototypes, open critiques — feedback is cheapest before anything is polished.',
+    title: 'Prototyping as early design',
+    body: 'I jump into prototyping early - whether through vibe coding or clickable Figma prototypes.',
   },
   {
-    title: 'I design with engineering, not for it.',
-    body: 'Close collaboration with developers means fewer surprises, realistic scope, and details that survive to production.',
+    title: 'Deliver comprehensive specs',
+    body: 'I deliver design specs with a logical design system, with all user flows taken into account.',
   },
   {
-    title: 'I sweat the details that people feel.',
-    body: 'Microcopy, states, motion, accessibility — the small things that make a product feel trustworthy.',
+    title: 'Execute with cross-functional teams',
+    body: 'I work with product managers, engineers, and other roles like marketing to deliver a working product.',
   },
 ]
 
-export const services = [
-  {
-    tone: 'purple',
-    eyebrow: 'Product design',
-    title: 'From fuzzy problem to shipped product',
-    body: 'Discovery, user flows, interaction design and high-fidelity UI — taking ideas from a whiteboard to something real people can use.',
-    cta: 'See my work',
-    href: '#work',
+export const prototypes = {
+  voicepal: {
+    eyebrow: 'VoicePal 语伴',
+    title: ['Step inside.', 'Start talking.'],
+    body: 'Learn Mandarin by living it. Order a coffee, haggle for tangerines or sit down to hotpot, and talk your way through with someone who talks back.',
+    status: 'Coming soon', // shown until there is an href
+    cta: 'Try the prototype',
+    href: '/prototypes/voicepal', // its own app; see Hosting in the README. null shows the status instead
+    // The lines are the characters' real openers. If you change the Chinese, also update
+    // the text= list of the Noto Serif SC font in index.html.
+    scenes: [
+      {
+        id: 'cafe',
+        name: 'The Café',
+        portrait: '/voicepal/cafe.jpg',
+        plant: '/voicepal/coffee.webp',
+        zh: '您想喝点儿什么？',
+        pinyin: 'Nín xiǎng hē diǎnr shénme?',
+        en: 'What would you like to drink?',
+      },
+      {
+        id: 'market',
+        name: 'The Market',
+        portrait: '/voicepal/market.jpg',
+        plant: '/voicepal/tangerines.webp',
+        zh: '要不要尝尝？',
+        pinyin: 'Yào bu yào chángchang?',
+        en: 'Want to try one?',
+      },
+      {
+        id: 'hotpot',
+        name: 'Hotpot Night',
+        portrait: '/voicepal/hotpot.jpg',
+        plant: '/voicepal/chilli.webp',
+        zh: '请问几位？',
+        pinyin: 'Qǐngwèn jǐ wèi?',
+        en: 'How many of you are there?',
+      },
+    ],
   },
-  {
-    tone: 'blue',
-    eyebrow: 'Systems & research',
-    title: 'Foundations that help teams move faster',
-    body: 'Design systems, component libraries and research programs that keep products consistent as they grow.',
-    cta: 'Get in touch',
-    href: '#contact',
-  },
-]
-
-export const contact = {
-  eyebrow: "What's next",
-  // Same *asterisk* syntax as the hero.
-  line: "Have an idea? Let's *talk*.",
-  body: "I'm open to full-time roles and select freelance projects. I'd love to hear what you're building.",
 }

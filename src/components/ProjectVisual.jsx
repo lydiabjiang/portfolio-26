@@ -1,17 +1,17 @@
 // Placeholder artwork for case-study cards. Swap for real screenshots:
 // <img src="/work/project.png" alt="" /> inside .project__media.
 
+// Decorative, so it's hidden from screen readers (otherwise its text, like "72%",
+// gets read as part of the link it sits in).
 export default function ProjectVisual({ kind }) {
-  if (kind === 'mobile') return <Mobile />
-  if (kind === 'system') return <System />
-  if (kind === 'research') return <Research />
-  return <Dashboard />
+  const Visual = { mobile: Mobile, system: System, research: Research }[kind] ?? Dashboard
+  return <Visual />
 }
 
 function Dashboard() {
   const bars = [38, 55, 47, 72, 64, 88, 70, 94, 80, 60, 76, 98]
   return (
-    <div className="pv pv-window">
+    <div aria-hidden="true" className="pv pv-window">
       <div className="pv-window__bar">
         <i /> <i /> <i />
       </div>
@@ -44,7 +44,7 @@ function Dashboard() {
 
 function Mobile() {
   return (
-    <div className="pv pv-phones">
+    <div aria-hidden="true" className="pv pv-phones">
       <div className="pv-phone">
         <b className="pv-line" style={{ width: '40%' }} />
         <div className="pv-phone__hero">
@@ -75,7 +75,7 @@ function Mobile() {
 
 function System() {
   return (
-    <div className="pv pv-system">
+    <div aria-hidden="true" className="pv pv-system">
       <div className="pv-swatches">
         {['#c4a6ff', '#a6baff', '#dedede', '#8a8a8a', '#2a2a2a'].map((c) => (
           <span key={c} style={{ background: c }} />
@@ -108,7 +108,7 @@ function Research() {
     { tone: 'light', notes: [[65, 80], [80, 55], [70, 45]] },
   ]
   return (
-    <div className="pv pv-board">
+    <div aria-hidden="true" className="pv pv-board">
       {columns.map((col, ci) => (
         <div className="pv-board__col" key={ci}>
           <b className="pv-line" style={{ width: '55%' }} />

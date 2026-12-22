@@ -8,7 +8,13 @@ export default function Footer() {
           © {new Date().getFullYear()} {site.name}
         </span>
         <span>{site.role}</span>
-        <a href="#top">Back to top ↑</a>
+        <button
+          type="button"
+          className="footer__top"
+          onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+        >
+          Back to top ↑
+        </button>
       </div>
     </footer>
   )

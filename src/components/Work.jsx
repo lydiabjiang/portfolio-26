@@ -1,5 +1,6 @@
-import { projects } from '../content'
-import ProjectVisual from './ProjectVisual'
+import { Link } from 'react-router-dom'
+import { projects } from '../projects'
+import ProjectImage from './ProjectImage'
 import Reveal from './Reveal'
 
 export default function Work() {
@@ -12,10 +13,8 @@ export default function Work() {
         <div className="projects">
           {projects.map((p, i) => (
             <Reveal key={p.title} as="article" className="project" delay={(i % 2) * 100}>
-              <a href={p.href} className="project__link">
-                <div className={`project__media accent-${p.accent}`}>
-                  <ProjectVisual kind={p.visual} accent={p.accent} />
-                </div>
+              <Link to={`/work/${p.slug}`} className="project__link">
+                <ProjectImage project={p} />
                 <ul className="tags" aria-label="Tags">
                   {p.tags.map((t) => (
                     <li key={t}>{t}</li>
@@ -26,7 +25,7 @@ export default function Work() {
                   <br />
                   <span className="project__outcome">{p.outcome}</span>
                 </h3>
-              </a>
+              </Link>
             </Reveal>
           ))}
         </div>

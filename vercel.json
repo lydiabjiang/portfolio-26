@@ -1,0 +1,28 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "redirects": [
+    { "source": "/portfolio", "destination": "/#work", "permanent": true },
+    { "source": "/portfolio/google", "destination": "/work/google", "permanent": true },
+    { "source": "/portfolio/allstate", "destination": "/work/allstate-virtual-assist", "permanent": true },
+    { "source": "/portfolio/ava", "destination": "/work/ava", "permanent": true },
+    { "source": "/portfolio/uxdwithme", "destination": "/work/uxd-with-me", "permanent": true },
+    { "source": "/about", "destination": "/", "permanent": false },
+    { "source": "/art", "destination": "/", "permanent": false }
+  ],
+  "rewrites": [
+    {
+      "source": "/prototypes/voicepal",
+      "destination": "https://chinese-voicepal.vercel.app/prototypes/voicepal"
+    },
+    {
+      "source": "/prototypes/voicepal/",
+      "destination": "https://chinese-voicepal.vercel.app/prototypes/voicepal"
+    },
+    {
+      "source": "/prototypes/voicepal/:path*",
+      "destination": "https://chinese-voicepal.vercel.app/prototypes/voicepal/:path*"
+    },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
