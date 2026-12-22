@@ -9,9 +9,10 @@ export const site = {
 }
 
 export const nav = [
-  { label: 'Work', href: '#work' },
-  { label: 'Approach', href: '#approach' },
-  { label: 'Prototypes', href: '#prototypes' },
+  { label: 'Work', href: '/#work' },
+  { label: 'Approach', href: '/#approach' },
+  { label: 'Prototypes', href: '/#prototypes' },
+  // The Art page (/art) isn't linked yet. To add it: { label: 'Art', href: '/art' }
 ]
 
 export const hero = {
@@ -60,7 +61,7 @@ export const prototypes = {
     body: 'Learn Mandarin by living it. Order a coffee, haggle for tangerines or sit down to hotpot, and talk your way through with someone who talks back.',
     status: 'Coming soon', // shown until there is an href
     cta: 'Try the prototype',
-    href: '/prototypes/voicepal', // its own app; see Hosting in the README. null shows the status instead
+    href: 'https://voicepal.lydiajiang.dev', // its own app and Vercel project. null shows the status instead
     // The lines are the characters' real openers. If you change the Chinese, also update
     // the text= list of the Noto Serif SC font in index.html.
     scenes: [

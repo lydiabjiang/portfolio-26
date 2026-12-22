@@ -38,7 +38,8 @@ export default function Nav() {
         <nav className="nav__links" aria-label="Primary">
           {nav.map((item) => (
             // Links like "/#work" work from any page; ScrollManager scrolls to the section.
-            <Link key={item.href} to={`/${item.href}`}>
+            // Links to whole pages stay visible on phones, where section links are hidden.
+            <Link key={item.href} to={item.href} className={item.href.includes('#') ? '' : 'nav__page'}>
               {item.label}
             </Link>
           ))}

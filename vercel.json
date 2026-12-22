@@ -8,21 +8,10 @@
     { "source": "/portfolio/ava", "destination": "/work/ava", "permanent": true },
     { "source": "/portfolio/uxdwithme", "destination": "/work/uxd-with-me", "permanent": true },
     { "source": "/about", "destination": "/", "permanent": false },
-    { "source": "/art", "destination": "/", "permanent": false }
+    { "source": "/art", "destination": "/", "permanent": false },
+    { "source": "/art/", "destination": "/", "permanent": false },
+    { "source": "/voicepal", "destination": "https://voicepal.lydiajiang.dev", "permanent": false },
+    { "source": "/prototypes/voicepal", "destination": "https://voicepal.lydiajiang.dev", "permanent": false }
   ],
-  "rewrites": [
-    {
-      "source": "/prototypes/voicepal",
-      "destination": "https://chinese-voicepal.vercel.app/prototypes/voicepal"
-    },
-    {
-      "source": "/prototypes/voicepal/",
-      "destination": "https://chinese-voicepal.vercel.app/prototypes/voicepal"
-    },
-    {
-      "source": "/prototypes/voicepal/:path*",
-      "destination": "https://chinese-voicepal.vercel.app/prototypes/voicepal/:path*"
-    },
-    { "source": "/(.*)", "destination": "/index.html" }
-  ]
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
 }
